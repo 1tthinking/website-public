@@ -1,0 +1,141 @@
+[
+  
+    ["About", "Page", "/", ""],
+  
+    ["Publications", "Page", "/publications/", ""],
+  
+    ["Teaching", "Page", "/teaching/", ""],
+  
+    ["Activities", "Page", "/activities/", ""],
+  
+  
+    ["CSE 101 · Design and Analysis of Algorithms", "Fall 2025", "/teaching/cse101-2025/", "Undergraduate course teaching"],
+  
+    ["CSE 190 · Quantum Cryptography", "Winter 2024", "/teaching/cse190/", "Undergraduate course teaching"],
+  
+    ["CSE 202 · Algorithm Design and Analysis", "Fall 2024", "/teaching/cse202-2024/", "Graduate course teaching"],
+  
+    ["CSE 202 · Algorithm Design and Analysis", "Fall 2025", "/teaching/cse202-2025/", "Graduate course teaching"],
+  
+    ["CSE 291 · Quantum Cryptography", "Fall 2023", "/teaching/cse291-2023/", "Graduate course teaching"],
+  
+    ["CSE 291 · Quantum Complexity: A Cryptographic Perspective", "Winter 2025", "/teaching/cse291-2025/", "Graduate course teaching"],
+  
+    ["CSE 291T · Quantum Cryptography", "Winter 2026", "/teaching/cse291-2026/", "Graduate course teaching"],
+  
+  
+    ["More is Less: Optimal Security for Haar Quantum Money and More", "Paper", "/publications/#haar-quantum-money", "Zihan Hao Xingjian Li Wei Zhan 2026 "],
+  
+    ["An Operator-Norm Approach to Security with Quantum Advice: Tight(er) Bounds for Decision Games and Salting", "Paper", "/publications/#operator-norm-quantum-advice", "Minki Hhan Sunghyuk Jo 2026 QIP 2027 (contributed talk)"],
+  
+    ["Parallel Quantum Advantage with Limited Adaptivity Requires Structure", "Paper", "/publications/#parallel-quantum-advantage-limited-adaptivity", "Saachi Mutreja 2026 SODA 2027"],
+  
+    ["Unclonable encryption from BB84 states: a simultaneous Goldreich-Levin reduction", "Paper", "/publications/#unclonable-encryption-bb84", "Andrea Coladangelo Ziyi Xie 2026 QIP 2027 (joint contributed talk)"],
+  
+    ["Impossibility of Perfectly Complete Many-Round Key Agreement in the QROM", "Paper", "/publications/#many-round-key-agreement-qrom", "Longcheng Li Qian Li Xingjian Li 2026 "],
+  
+    ["On the Need for (Quantum) Memory with Short Outputs", "Paper", "/publications/#quantum-memory-short-outputs", "Zihan Hao Zikuan Huang 2026 STOC 2026 QIP 2027 (contributed talk)"],
+  
+    ["Cryptomania v.s. Minicrypt in a Quantum World", "Paper", "/publications/#cryptomania-minicrypt-quantum-world", "Longcheng Li Qian Li Xingjian Li 2025 CRYPTO 2026"],
+  
+    ["The curious case of \"XOR repetition\" of monogamy-of-entanglement games", "Paper", "/publications/#xor-repetition-monogamy-games", "Andrea Coladangelo Ziyi Xie 2025 ITCS 2026"],
+  
+    ["NISQ Security and Complexity via Simple Classical Reasoning", "Paper", "/publications/#nisq-security-simple-classical-reasoning", "Alexandru Cojocaru Juan Garay Fang Song 2025 TCC 2025 QCRYPT 2025"],
+  
+    ["Quantum Lifting for Invertible Permutations and Ideal Ciphers", "Paper", "/publications/#quantum-lifting-invertible-permutations", "Alexandru Cojocaru Minki Hhan Takashi Yamakawa Aaram Yun 2025 CRYPTO 2025 QIP 2026 (joint contributed talk)"],
+  
+    ["LWE with Quantum Amplitudes: Algorithm, Hardness, and Oblivious Sampling", "Paper", "/publications/#slwe-gaussian-amplitudes", "Yilei Chen Zihan Hu Han Luo Yaxin Tu 2025 CRYPTO 2025"],
+  
+    ["Toward the Impossibility of Perfect Complete Quantum PKE from OWFs", "Paper", "/publications/#perfect-complete-quantum-pke-owfs", "Longcheng Li Qian Li Xingjian Li 2024 ITCS 2025 QIP 2025"],
+  
+    ["Improved Quantum Lifting by Coherent Measure-and-Reprogram", "Paper", "/publications/#improved-quantum-lifting", "Alexandru Cojocaru Juan Garay Fang Song 2024 ASIACRYPT 2024"],
+  
+    ["Unclonable Secret Sharing", "Paper", "/publications/#unclonable-secret-sharing", "Prabhanjan Ananth Vipul Goyal Jiahui Liu 2024 ASIACRYPT 2024"],
+  
+    ["Tight Characterizations for Preprocessing against Cryptographic Salting", "Paper", "/publications/#cryptographic-salting-preprocessing", "Fangqi Dong Kewen Wu 2024 CRYPTO 2024"],
+  
+    ["How (not) to Build Quantum PKE in Minicrypt", "Paper", "/publications/#qpke-minicrypt", "Longcheng Li Qian Li Xingjian Li 2024 CRYPTO 2024 QIP 2025"],
+  
+    ["The NISQ Complexity of Collision Finding", "Paper", "/publications/#nisq-collision-finding", "Yassine Hamoudi Makrand Sinha 2023 EUROCRYPT 2024"],
+  
+    ["On Time-Space Lower Bounds for Finding Short Collisions in Sponge Hash Functions", "Paper", "/publications/#short-collisions-sponge-hash", "Akshima Xiaoqi Duan Siyao Guo 2023 TCC 2023"],
+  
+    ["Classical vs Quantum Advice and Proofs under Classically-Accessible Oracle", "Paper", "/publications/#classical-quantum-advice", "Xingjian Li Angelos Pelecanos Takashi Yamakawa 2023 ITCS 2024"],
+  
+    ["Cloning Games: A General Framework for Unclonable Primitives", "Paper", "/publications/#cloning-games", "Prabhanjan Ananth Fatih Kaleoglu 2023 CRYPTO 2023"],
+  
+    ["Non-uniformity and Quantum Advice in the Quantum Random Oracle Model", "Paper", "/publications/#nonuniform-quantum-advice-qrom", " 2022 EUROCRYPT 2023 QIP 2023"],
+  
+    ["Memory-Sample Lower Bounds for Learning with Classical-Quantum Hybrid Memory", "Paper", "/publications/#memory-sample-lower-bounds", "Ran Raz Wei Zhan 2022 STOC 2023 QIP 2023"],
+  
+    ["Depth-Bounded Quantum Cryptography with Applications to One-Time Memory and More", "Paper", "/publications/#depth-bounded-quantum-cryptography", " 2022 ITCS 2023 QIP 2023"],
+  
+    ["On the Feasibility of Unclonable Encryption, and More", "Paper", "/publications/#unclonable-encryption", "Prabhanjan Ananth Fatih Kaleoglu Xingjian Li Mark Zhandry 2022 CRYPTO 2022 QIP 2023"],
+  
+    ["Time-Space Lower Bounds for Finding Collisions in Merkle-Damgård Hash Functions", "Paper", "/publications/#collisions-merkle-damgard", "Akshima Siyao Guo 2022 CRYPTO 2022 Journal of Cryptology"],
+  
+    ["Collusion-Resistant Copy-Protection for Watermarkable Functionalities", "Paper", "/publications/#collusion-resistant-copy-protection", "Jiahui Liu Luowen Qian Mark Zhandry 2022 TCC 2022 QIP 2023"],
+  
+    ["Beating Classical Impossibility of Position Verification", "Paper", "/publications/#position-verification", "Jiahui Liu Luowen Qian 2021 ITCS 2022 QIP 2022"],
+  
+    ["Quantum Algorithms for Variants of Average-Case Lattice Problems via Filtering", "Paper", "/publications/#average-case-lattice-filtering", "Yilei Chen Mark Zhandry 2021 EUROCRYPT 2022 QIP 2022"],
+  
+    ["Hidden Cosets and Applications to Unclonable Cryptography", "Paper", "/publications/#hidden-cosets", "Andrea Coladangelo Jiahui Liu Mark Zhandry 2021 CRYPTO 2021 QCRYPT 2021 QIP 2022"],
+  
+    ["On the Impossibility of Post-Quantum Black-Box Zero-Knowledge in Constant Rounds", "Paper", "/publications/#post-quantum-black-box-zk", "Nai-Hui Chia Kai-Min Chung Takashi Yamakawa 2021 FOCS 2021 QCRYPT 2021 QIP 2022"],
+  
+    ["Unifying Presampling via Concentration Bounds", "Paper", "/publications/#unifying-presampling", "Siyao Guo Qian Li Jiapeng Zhang 2020 TCC 2021"],
+  
+    ["New Approaches for Quantum Copy-Protection", "Paper", "/publications/#quantum-copy-protection", "Scott Aaronson Jiahui Liu Mark Zhandry Ruizhe Zhang 2020 CRYPTO 2021 TQC 2021"],
+  
+    ["Tight Quantum Time-Space Tradeoffs for Function Inversion", "Paper", "/publications/#quantum-time-space-inversion", "Kai-Min Chung Siyao Guo Luowen Qian 2020 FOCS 2020"],
+  
+    ["Quantum Immune One-Time Memories", "Paper", "/publications/#quantum-immune-one-time-memories", "Amit Sahai Mark Zhandry 2020 "],
+  
+    ["Revisiting Post-Quantum Fiat-Shamir", "Paper", "/publications/#post-quantum-fiat-shamir", "Mark Zhandry 2019 CRYPTO 2019"],
+  
+    ["On Finding Quantum Multi-collisions", "Paper", "/publications/#quantum-multicollisions", "Mark Zhandry 2018 EUROCRYPT 2019"],
+  
+    ["Decomposable Obfuscation: A Framework for Building Applications of Obfuscation From Polynomial Hardness", "Paper", "/publications/#decomposable-obfuscation", "Mark Zhandry 2016 TCC 2017 Journal of Cryptology"],
+  
+    ["Arboral Satisfaction: Recognition and LP Approximation", "Paper", "/publications/#arboral-satisfaction", "Erik Demaine Varun Ganesan Vladislav Kontsevoi Quanquan C. Liu Fermi Ma Ofir Nachum Aaron Sidford Erik Waingarten Daniel Ziegler 2015 IPL 2017"],
+  
+    ["Inductive Coloring: Implementing Basic Communication Primitives with Rayleigh-fading Interference", "Paper", "/publications/#inductive-coloring", "Yuexuan Wang Dongxiao Yu Francis CM Lau 2015 INFOCOM 2016"],
+  
+    ["Mechanism Design for Route Allocation in Multiple-Commodity Network", "Paper", "/publications/#route-allocation-mechanism-design", "Yicheng Liu Pingzhong Tang 2015 AAMAS 2014"],
+  
+  
+    ["On the need for (quantum) memory with short outputs", "Talk", "/activities/#memory-short-outputs", "Kyoto Workshop on Quantum Information, Computation, and Foundations"],
+  
+    ["How (not) to Build QPKE in Minicrypt", "Talk", "/activities/#qpke-minicrypt", "QIP UC Santa Barbara QuACT"],
+  
+    ["Memory-Sample Lower Bounds for Learning with Classical-Quantum Hybrid Memory", "Talk", "/activities/#memory-sample-lower-bounds", "STOC"],
+  
+    ["Depth-Bounded Quantum Cryptography with Applications to One-Time Memory", "Talk", "/activities/#depth-bounded-quantum-cryptography", "ITCS 2023"],
+  
+    ["Non-uniformity, Quantum Advice in the Quantum Random Oracle Model", "Talk", "/activities/#quantum-advice-qrom", "Hon-Hai Research Institute seminar Quantum Cryptography Workshop 2022 Third Kyoto Workshop on Quantum Information, Computation, and Foundations CMU Cylab Crypto Seminar"],
+  
+    ["On the Feasibility of Unclonable Encryption, and More", "Talk", "/activities/#unclonable-encryption", "CRYPTO"],
+  
+    ["Quantum Algorithms for Variants of Average-Case Lattice Problems via Filtering", "Talk", "/activities/#average-case-lattice-filtering", "UCSB CS Theory Colloquium Series QIP contributed talk EUROCRYPT"],
+  
+    ["Beating Classical Impossibility of Position Verification", "Talk", "/activities/#position-verification", "Monash Cybersecurity Seminars"],
+  
+    ["Unclonable Cryptography", "Talk", "/activities/#unclonable-cryptography", "Simons Meet the Fellow"],
+  
+    ["Cryptography in the Age of Quantum Computers 2.0", "Talk", "/activities/#cryptography-age-quantum-computers-2-0", "Ph.D. Defense"],
+  
+    ["Hidden Cosets and Applications to Unclonable Cryptography", "Talk", "/activities/#hidden-cosets", "QIP contributed talk Second Kyoto Workshop on Quantum Information, Computation, and Foundations UIUC Crypto Seminar MIT CIS seminar CRYPTO QCRYPT"],
+  
+    ["On the Impossibility of Post-Quantum Black-Box Zero-Knowledge in Constant Rounds", "Talk", "/activities/#post-quantum-black-box-zk", "QIP contributed talk"],
+  
+    ["Unifying Presampling via Concentration Bounds", "Talk", "/activities/#unifying-presampling", "TCC"],
+  
+    ["Revisiting Post-Quantum Fiat-Shamir", "Talk", "/activities/#post-quantum-fiat-shamir", "CRYPTO NYU Shanghai Institute for Theoretical Computer Science, Shanghai University of Finance and Economics Shanghai Jiao Tong University Visa Research Fujitsu Research of America"],
+  
+    ["On Finding Quantum Multi-collisions", "Talk", "/activities/#quantum-multicollisions", "EUROCRYPT"],
+  
+    ["Decomposable Obfuscation", "Talk", "/activities/#decomposable-obfuscation", "TCC"],
+  
+  ["Program committees and reviewing", "Service", "/activities/#committees", "activities conference journal"]
+]
